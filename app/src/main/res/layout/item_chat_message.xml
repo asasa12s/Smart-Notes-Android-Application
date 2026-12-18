@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="4dp"
+    android:layout_marginBottom="4dp">
+
+    <!-- Received Message (Left) -->
+    <LinearLayout
+        android:id="@+id/layoutReceived"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:maxWidth="280dp"
+        android:layout_gravity="start"
+        android:visibility="gone"
+        android:background="@drawable/chat_bubble_received"
+        android:padding="4dp">
+
+        <TextView
+            android:id="@+id/tvMessageReceived"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hello!"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvTimeReceived"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10:30 PM"
+            android:textSize="10sp"
+            android:textColor="#999999"
+            android:layout_gravity="end"
+            android:padding="4dp"/>
+    </LinearLayout>
+
+    <!-- Sent Message (Right) -->
+    <LinearLayout
+        android:id="@+id/layoutSent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:maxWidth="280dp"
+        android:layout_gravity="end"
+        android:visibility="gone"
+        android:background="@drawable/chat_bubble_sent"
+        android:padding="4dp">
+
+        <TextView
+            android:id="@+id/tvMessageSent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hi!"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/tvTimeSent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10:31 PM"
+            android:textSize="10sp"
+            android:textColor="#BBDEFB"
+            android:layout_gravity="end"
+            android:padding="4dp"/>
+    </LinearLayout>
+
+</LinearLayout>

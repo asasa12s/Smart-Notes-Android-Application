@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="open">Open Navigation</string>
+    <string name="close">Close Navigation</string>
+
+    <!-- Drawer Strings -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- AI API Strings -->
+    <string name="ai_api_key"></string>
+    <string name="ai_api_endpoint">https://api.openai.com/v1/chat/completions</string>
+</resources>

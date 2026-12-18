@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- Toolbar with Back button -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarProfile"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#FF9800"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        app:title="My Profile"
+        app:titleTextColor="#FFFFFF"
+        app:navigationIcon="@drawable/ic_arrow_back" />
+
+    <!-- Profile Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- Profile Picture -->
+            <ImageView
+                android:id="@+id/ivProfilePicture"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/ic_default_avatar"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="24dp"
+                android:scaleType="centerCrop"
+                android:background="@drawable/circle_border" />
+
+            <!-- ===== PERSONAL INFO ===== -->
+            <TextView
+                style="@style/SectionHeaderStyle"
+                android:text="Personal Info"
+                android:layout_marginTop="16dp" />
+
+            <!-- Name -->
+            <LinearLayout
+                style="@style/InfoRowStyle">
+                <TextView style="@style/InfoLabelStyle" android:text="Name" />
+                <TextView android:id="@+id/tvName" style="@style/InfoValueStyle" />
+            </LinearLayout>
+
+            <!-- Gender -->
+            <LinearLayout
+                style="@style/InfoRowStyle">
+                <TextView style="@style/InfoLabelStyle" android:text="Gender" />
+                <TextView android:id="@+id/tvGender" style="@style/InfoValueStyle" />
+            </LinearLayout>
+
+            <!-- Date of Birth -->
+            <LinearLayout
+                style="@style/InfoRowStyle">
+                <TextView style="@style/InfoLabelStyle" android:text="Date of Birth" />
+                <TextView android:id="@+id/tvDob" style="@style/InfoValueStyle" />
+            </LinearLayout>
+
+            <View style="@style/DividerStyle" />
+
+            <!-- ===== CONTACT DETAILS ===== -->
+            <TextView
+                style="@style/SectionHeaderStyle"
+                android:text="Contact Details"
+                android:layout_marginTop="16dp" />
+
+            <!-- Email -->
+            <LinearLayout
+                style="@style/InfoRowStyle">
+                <TextView style="@style/InfoLabelStyle" android:text="Email" />
+                <TextView android:id="@+id/tvEmail" style="@style/InfoValueStyle" />
+            </LinearLayout>
+
+            <!-- Phone Number -->
+            <LinearLayout
+                style="@style/InfoRowStyle">
+                <TextView style="@style/InfoLabelStyle" android:text="Phone Number" />
+                <TextView android:id="@+id/tvPhone" style="@style/InfoValueStyle" />
+            </LinearLayout>
+
+            <!-- Country -->
+            <LinearLayout
+                style="@style/InfoRowStyle">
+                <TextView style="@style/InfoLabelStyle" android:text="Country" />
+                <TextView android:id="@+id/tvCountry" style="@style/InfoValueStyle" />
+            </LinearLayout>
+
+            <View style="@style/DividerStyle" />
+
+            <!-- ===== ACCOUNT SECURITY ===== -->
+            <TextView
+                style="@style/SectionHeaderStyle"
+                android:text="Account Security"
+                android:layout_marginTop="16dp" />
+
+            <!-- Password (masked) -->
+            <LinearLayout
+                style="@style/InfoRowStyle">
+                <TextView style="@style/InfoLabelStyle" android:text="Password" />
+                <TextView
+                    android:id="@+id/tvPassword"
+                    style="@style/InfoValueStyle"
+                    android:text="********" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

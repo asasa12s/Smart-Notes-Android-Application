@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Call Logs"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A1A"
+        android:layout_marginBottom="12dp" />
+
+    <ListView
+        android:id="@+id/listViewCallLogs"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="8dp"
+        android:padding="4dp" />
+
+    <Button
+        android:id="@+id/btnCloseCallLogs"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Close"
+        android:background="#FF9800"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:stateListAnimator="@null"
+        android:elevation="0dp"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>

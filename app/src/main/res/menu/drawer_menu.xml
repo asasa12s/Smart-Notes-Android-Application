@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ============ PROFILE SECTION ============ -->
+    <item
+        android:id="@+id/nav_section_profile"
+        android:title="Profile"
+        android:enabled="false" />
+
+    <item
+        android:id="@+id/nav_show_profile"
+        android:icon="@drawable/ic_person"
+        android:title="Show Profile" />
+
+    <item
+        android:id="@+id/nav_edit_profile"
+        android:icon="@drawable/ic_edit_profile"
+        android:title="Edit Profile" />
+
+    <!-- ============ NOTES SECTION ============ -->
+    <item
+        android:id="@+id/nav_section_notes"
+        android:title="Notes"
+        android:enabled="false" />
+
+    <item
+        android:id="@+id/nav_all_notes"
+        android:icon="@drawable/ic_all_notes"
+        android:title="All Notes" />
+
+    <item
+        android:id="@+id/nav_folders"
+        android:icon="@drawable/ic_folders"
+        android:title="Folders" />
+
+    <item
+        android:id="@+id/nav_add_folder"
+        android:icon="@drawable/ic_add_folder"
+        android:title="Add New Folder" />
+
+    <item
+        android:id="@+id/nav_trash"
+        android:icon="@drawable/ic_trash"
+        android:title="Trash" />
+
+    <item
+        android:id="@+id/nav_shared"
+        android:icon="@drawable/ic_share_note"
+        android:title="Share Note" />
+
+    <!-- ============ COMMUNICATIONS SECTION ============ -->
+    <item
+        android:id="@+id/nav_section_communications"
+        android:title="Communications"
+        android:enabled="false" />
+
+    <item
+        android:id="@+id/nav_sms"
+        android:icon="@drawable/ic_messages"
+        android:title="Messages" />
+
+    <item
+        android:id="@+id/nav_send_email"
+        android:icon="@drawable/ic_email"
+        android:title="Email" />
+
+    <item
+        android:id="@+id/nav_phone_call"
+        android:icon="@drawable/ic_phone_call"
+        android:title="Phone Call" />
+
+    <item
+        android:id="@+id/nav_chat"
+        android:icon="@drawable/ic_customer_support"
+        android:title="Live Chat" />
+
+    <!-- ============ EDITING SECTION ============ -->
+    <item
+        android:id="@+id/nav_section_editing"
+        android:title="Editing"
+        android:enabled="false" />
+
+    <item
+        android:id="@+id/nav_image_editor"
+        android:icon="@drawable/ic_image_editor"
+        android:title="Image Editor" />
+
+    <!-- ============ TOOLS SECTION ============ -->
+    <item
+        android:id="@+id/nav_section_tools"
+        android:title="Tools"
+        android:enabled="false" />
+
+    <item
+        android:id="@+id/nav_bluetooth"
+        android:icon="@drawable/ic_bluetooth"
+        android:title="Bluetooth" />
+
+    <item
+        android:id="@+id/nav_voice_recorder"
+        android:icon="@drawable/ic_voice_recorder"
+        android:title="Voice Recorder" />
+
+    <item
+        android:id="@+id/nav_ringtone"
+        android:icon="@drawable/ic_ringtone"
+        android:title="Ringtone" />
+
+    <item
+        android:id="@+id/nav_camera"
+        android:icon="@drawable/ic_camera"
+        android:title="Camera" />
+
+    <!-- ✅ NEW: AI Assistant -->
+    <item
+        android:id="@+id/nav_ai"
+        android:icon="@drawable/ic_ai_bot"
+        android:title="AI Assistant" />
+
+    <!-- ============ LOGOUT ============ -->
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="Logout" />
+
+</menu>

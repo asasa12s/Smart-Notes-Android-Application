@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔵 Bluetooth Control"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A1A"
+        android:paddingBottom="16dp"
+        android:gravity="center" />
+
+    <Button
+        android:id="@+id/btn_bluetooth_on_off"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Turn Bluetooth ON"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/btn_bluetooth_orange"
+        android:stateListAnimator="@null"
+        android:elevation="0dp" />
+
+    <Button
+        android:id="@+id/btn_discoverable"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="🔍 Make Device Discoverable"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/btn_bluetooth_orange"
+        android:stateListAnimator="@null"
+        android:elevation="0dp" />
+
+    <Button
+        android:id="@+id/btn_scan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="📡 Scan for Devices"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/btn_bluetooth_orange"
+        android:stateListAnimator="@null"
+        android:elevation="0dp" />
+
+    <Button
+        android:id="@+id/btn_stop_scan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="⏹ Stop Scan"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/btn_bluetooth_orange"
+        android:stateListAnimator="@null"
+        android:elevation="0dp" />
+
+    <Button
+        android:id="@+id/btn_auto_off"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="⏰ Enable Auto-Off (5 min)"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/btn_bluetooth_orange"
+        android:stateListAnimator="@null"
+        android:elevation="0dp" />
+
+    <Button
+        android:id="@+id/btn_close"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="✕ Close"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/btn_bluetooth_orange"
+        android:stateListAnimator="@null"
+        android:elevation="0dp" />
+
+    <!-- Device List -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Available Devices:"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp" />
+
+    <ListView
+        android:id="@+id/listview_devices"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="#F5F5F5"
+        android:divider="#E0E0E0"
+        android:dividerHeight="1dp"
+        android:padding="4dp" />
+
+</LinearLayout>
